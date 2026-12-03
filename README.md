@@ -1,1 +1,1 @@
-# DAA-Practicals
+# AI-Practicals
